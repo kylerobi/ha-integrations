@@ -1,5 +1,7 @@
 # Home Assistant integrations
 
+**[See them with screenshots](https://kylerobi.github.io/ha-integrations/)**
+
 Each one opens in your Home Assistant Marketplace with one click. Requires Home Assistant
 2026.12 or newer. These are early versions, so expect changes and the occasional bug.
 
