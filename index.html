@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Home Assistant integrations</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Notification History and User Calendars for Home Assistant. Add either one from the Marketplace with one click.">
+<meta name="description" content="Notification History, User Calendars and GPU Usage for Home Assistant. Add any of them from the Marketplace with one click.">
 <link rel="icon" href="images/user-calendars-icon.png">
 <style>
 @font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
@@ -80,10 +80,11 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-betwe
   <div class="in">
     <div class="words">
       <h1>Home Assistant integrations</h1>
-      <p>Free, open source, and running entirely on your own Home Assistant.</p>
+      <p>Free, open source, and running entirely on your own network.</p>
       <nav class="jump" aria-label="Integrations">
         <a href="#notification-history"><img src="images/notification-history-icon.png" alt="" width="256" height="256">Notification History</a>
         <a href="#user-calendars"><img src="images/user-calendars-icon.png" alt="" width="256" height="256">User Calendars</a>
+        <a href="#gpu-usage"><img src="images/gpu-usage-icon.png" alt="" width="256" height="256">GPU Usage</a>
       </nav>
     </div>
     <div class="phones" aria-hidden="true">
@@ -140,6 +141,29 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-betwe
         </ul>
       </div>
       <img class="shot" src="images/user-calendars-desktop.webp" alt="The My Calendars page, showing a month of private and shared events in different colors" width="1600" height="1059" loading="lazy">
+    </div>
+  </section>
+
+  <section class="item dark band" id="gpu-usage">
+    <div class="in">
+      <div class="top">
+        <div>
+          <div class="name"><img src="images/gpu-usage-icon.png" alt="" width="256" height="256"><h2>GPU Usage</h2></div>
+          <p class="lead">Shows how busy each GPU is, in percent, on all your Linux, Windows and Mac computers.</p>
+          <div class="act">
+            <a class="btn" href="https://my.home-assistant.io/redirect/hacs_repository/?owner=kylerobi&amp;repository=ha-gpu-usage&amp;category=integration">Add to Home Assistant</a>
+            <a class="btn line" href="https://my.home-assistant.io/redirect/config_flow_start/?domain=gpu_usage">Set up after installing</a>
+          </div>
+          <p class="more">Beta. <a href="https://github.com/kylerobi/ha-gpu-usage/releases/latest">Agent downloads</a> · <a href="https://github.com/kylerobi/ha-gpu-usage">Guide and source</a></p>
+        </div>
+        <ul>
+          <li>One sensor for each GPU, ready for dashboards and automations</li>
+          <li>Reads NVIDIA, AMD, Intel and Apple GPUs</li>
+          <li>Counts 3D, compute and video work, like Windows Task Manager</li>
+          <li>Needs a small agent on each computer, which opens no ports</li>
+        </ul>
+      </div>
+      <img class="shot" src="images/gpu-usage-desktop.webp" alt="A dashboard showing the GPU usage of a gaming PC, a media server and a MacBook" width="1600" height="996" loading="lazy">
     </div>
   </section>
 
